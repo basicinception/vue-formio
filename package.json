@@ -27,7 +27,7 @@
   "homepage": "https://github.com/formio/vue-formio#readme",
   "dependencies": {
     "@types/vue": "^2.0.0",
-    "formiojs": "^4.13.8",
+    "formiojs": "github:basicinception/formio.js#v4.13.8-osprov1",
     "vue": "^2.6.14",
     "vue-class-component": "^7.2.6",
     "vue-property-decorator": "^8.2.2"
